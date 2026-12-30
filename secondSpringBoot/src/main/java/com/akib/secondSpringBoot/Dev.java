@@ -1,13 +1,15 @@
 package com.akib.secondSpringBoot;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 
 @Component
 public class Dev {
 
     @Autowired
-    private Laptop lap;
+//    @Qualifier("laptop")
+    private Computer c;
 
 //    public Dev(Laptop lap){
 //        this.lap = lap;
@@ -20,7 +22,7 @@ public class Dev {
 
     public void build(){
 
-        lap.compile();
+        c.compile();
         System.out.println("Building Something exiciting");
     }
 }
